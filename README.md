@@ -14,7 +14,7 @@ Pick **ONE** of three packages. They contain the same `ps2ai.dll`; only the mod 
 | **DXVK** | `d3d8.dll` + DXVK 3.1.1 (included) | PCs that need DXVK to run the game. Needs Vulkan 1.3 |
 | **ASI** | `scripts\NFSHP2-host.asi` for the Ultimate ASI Loader | players who already use ASI mods |
 
-Already using another of my mods ([Weather](https://github.com/m002017jp/NFSHP2-Weather-Mod), [Car Slots](https://github.com/m002017jp/NFSHP2-CarSlots-Mod), [Track Slots](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod), [PS2 Physics](https://github.com/m002017jp/NFSHP2-PS2-Physics-Mod))? Take the package with the same name. If yours is Weather 0.9.4.0, Car Slots 1.0.0.0, or older, copy this package last, so that the newer mod host stays.
+Already using another of my mods ([Weather](https://github.com/m002017jp/NFSHP2-Weather-Mod), [Car Slots](https://github.com/m002017jp/NFSHP2-CarSlots-Mod), [Track Slots](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod))? Take the package with the same name. If yours is Weather 0.9.4.0, Car Slots 1.0.0.0, or older, copy this package last, so that the newer mod host stays.
 
 ---
 
@@ -31,7 +31,7 @@ The rivals and the police of the PC and the PlayStation 2 version behave differe
 
 The mod aims to come close to the PS2 version, not to copy it: the lines of the rivals, traffic, pursuit levels, road blocks, and the helicopter are still those of the PC game, so some things will play differently.
 
-How the cars drive is not changed. For that there is a separate mod, [PS2 Physics](https://github.com/m002017jp/NFSHP2-PS2-Physics-Mod). Each works without the other. Nothing outside the `Mod` folder is changed.
+How the cars drive is not changed. For that there is a separate mod, PS2 Physics (not released yet). Each works without the other. Nothing outside the `Mod` folder is changed.
 
 ### Requirements
 
@@ -99,7 +99,7 @@ PC 版と PlayStation 2 版では、ライバルと警察の動きが違いま�
 
 目指しているのは PS2 版に近い体験で、完全な再現ではありません。ライバルの走行ライン、一般車、追跡レベル、検問、ヘリコプターは PC 版のままなので、違いを感じる部分もあります。
 
-車の走りは変えません。そちらは別の MOD、[PS2 Physics](https://github.com/m002017jp/NFSHP2-PS2-Physics-Mod) です。どちらも単独で動きます。`Mod` フォルダーの外のファイルは変更しません。
+車の走りは変えません。そちらは別の MOD、PS2 Physics（未公開）です。どちらも単独で動きます。`Mod` フォルダーの外のファイルは変更しません。
 
 **必要なもの：** `nfshp2.exe` **v2.42 No-CD fixed のみ**、Windows 10 / 11。PS2 版のゲームは必要ありません。
 
@@ -136,7 +136,7 @@ PC 版和 PlayStation 2 版的對手與警車，行為並不相同。這個 mod 
 
 目標是接近 PS2 版的體驗，不是完全重現。對手的路線、一般車、追捕等級、路障和直升機仍是 PC 版的，所以有些地方玩起來會不一樣。
 
-車子的行駛手感不變，那部分是另一個 mod：[PS2 Physics](https://github.com/m002017jp/NFSHP2-PS2-Physics-Mod)。兩個 mod 都能單獨使用。不修改 `Mod` 資料夾以外的檔案。
+車子的行駛手感不變，那部分是另一個 mod：PS2 Physics（尚未推出）。兩個 mod 都能單獨使用。不修改 `Mod` 資料夾以外的檔案。
 
 **需求：** 只支援 `nfshp2.exe` **v2.42 No-CD fixed**、Windows 10 / 11。不需要 PS2 版遊戲。
 
